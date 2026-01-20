@@ -1,0 +1,7 @@
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\AvaloniaApplication2.csproj.AssemblyReference.cache
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\Avalonia\Resources.Inputs.cache
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\Avalonia\resources
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\AvaloniaApplication2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\AvaloniaApplication2.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\AvaloniaApplication2.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\AvaloniaApplication2\AvaloniaApplication2\obj\Debug\net9.0\AvaloniaApplication2.csproj.CoreCompileInputs.cache
